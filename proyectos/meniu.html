@@ -1,0 +1,246 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Meniu | Documentación</title>
+
+    <link rel="stylesheet" href="../CSS/body.css">
+    <link rel="stylesheet" href="../CSS/windows.css">
+    <link rel="stylesheet" href="../CSS/word.css">
+    <link rel="stylesheet" href="../CSS/projects-extra.css">
+</head>
+<body>
+
+    <main class="desktop" aria-label="Escritorio del proyecto">
+        <a class="desktop-icon" href="../index.html">
+            <img src="../SOURCES/icons/w2k-programs.ico" alt="">
+            <span>Inicio</span>
+        </a>
+
+        <a class="desktop-icon" href="../proyectos.html">
+            <img src="../SOURCES/icons/w98_accessibility_two_windows.ico" alt="">
+            <span>Proyectos</span>
+        </a>
+
+
+        <button class="desktop-icon" type="button" data-open-window="projectDocWindow">
+            <img src="../SOURCES/icons/w2k-programs.ico" alt="">
+            <span>Documento</span>
+        </button>
+    </main>
+
+    <section class="win98-window doc-window is-open" id="projectDocWindow" aria-label="Documentación de Meniu">
+        <div class="window-titlebar drag-handle">
+            <div class="window-title">
+                <img src="../SOURCES/icons/w2k-programs.ico" alt="">
+                <span>Microsoft Word - Meniu</span>
+            </div>
+
+            <div class="window-buttons">
+                <button type="button" aria-label="Minimizar">_</button>
+                <button type="button" aria-label="Maximizar">□</button>
+                <button type="button" aria-label="Cerrar" data-close-window>×</button>
+            </div>
+        </div>
+
+        <img class="window-strip" src="../SOURCES/menu/word-toolbar-1.png" alt="">
+        <img class="window-strip" src="../SOURCES/menu/word-toolbar-2.png" alt="">
+        <img class="window-strip" src="../SOURCES/menu/word-toolbar-3.png" alt="">
+
+        <article class="doc-page">
+            <h1>Meniu</h1>
+            <p><strong>Menú digital por QR para restaurantes.</strong></p>
+
+            <h2>Descripción general</h2>
+            <p>
+                Meniu es una propuesta de plataforma para restaurantes donde los clientes pueden escanear un código QR desde su mesa y visualizar el menú digital sin instalar aplicaciones.
+            </p>
+
+            <h2>Lógica del sistema</h2>
+            <p>
+                La lógica del sistema se basa en mostrar categorías, productos, precios, descripciones, imágenes, alérgenos o ingredientes relevantes. También puede permitir ocultar productos agotados, actualizar precios y enviar pedidos al flujo del restaurante.
+            </p>
+
+            <h2>Tecnologías utilizadas</h2>
+                <ul>
+                    <li>React y TypeScript para la construcción de la interfaz.</li>
+                    <li>Vite como entorno de desarrollo y compilación del frontend.</li>
+                    <li>Tailwind CSS para el diseño visual y responsive.</li>
+                    <li>React Router DOM para la navegación entre vistas.</li>
+                    <li>PWA para permitir una experiencia similar a una aplicación instalable.</li>
+                    <li>NestJS con TypeScript para el desarrollo del backend.</li>
+                    <li>MySQL como base de datos relacional.</li>
+                    <li>TypeORM para la conexión entre el backend y la base de datos.</li>
+                    <li>JWT para autenticación de usuarios.</li>
+                    <li>Swagger para documentación y prueba de endpoints.</li>
+                    <li>Socket.IO para comunicación en tiempo real en módulos como pedidos.</li>
+                </ul>
+
+                <h2>Requisitos previos</h2>
+                <ul>
+                    <li>Navegador web moderno.</li>
+                    <li>Visual Studio Code u otro editor de código.</li>
+                    <li>Git instalado para clonar los repositorios.</li>
+                    <li>Node.js y npm instalados.</li>
+                    <li>MySQL instalado y en ejecución.</li>
+                    <li>Acceso a los repositorios del proyecto.</li>
+                    <li>
+                        Repositorio Frontend:
+                        <a class="win98-button" href="https://github.com/estvn/Meniu_Frontend" target="_blank">
+                            FrontEnd Meniu
+                        </a>
+                    </li>
+                    <li>
+                        Repositorio BackEnd:
+                        <a class="win98-button" href="https://github.com/RND322/Meniu_Backend" target="_blank">
+                            BackEnd Meniu
+                        </a>
+                    </li>
+                </ul>
+
+                <h2>Guía de instalación paso a paso</h2>
+                <ol>
+                    <li>
+                        Clonar los repositorios del frontend y backend:
+                        <pre><code>git clone https://github.com/estvn/Meniu_Frontend
+                git clone https://github.com/RND322/Meniu_Backend</code></pre>
+                    </li>
+
+                    <li>
+                        Abrir ambas carpetas en Visual Studio Code o en el editor de preferencia.
+                    </li>
+
+                    <li>
+                        Crear la base de datos en MySQL:
+                        <pre><code>CREATE DATABASE sistema_meniu;</code></pre>
+                    </li>
+
+                    <li>
+                        Ejecutar el script de base de datos incluido en el backend, ubicado en la carpeta:
+                        <pre><code>BD/scriptDBmeniu.txt</code></pre>
+                        Este script crea las tablas principales del sistema, como restaurantes, usuarios, mesas, categorías, productos, órdenes, planes y suscripciones.
+                    </li>
+
+                    <li>
+                        Configurar las variables de entorno del backend creando un archivo <strong>.env</strong> en la raíz del proyecto backend:
+                        <pre><code>DB_TYPE=mysql
+                DB_HOST=localhost
+                DB_PORT=3306
+                DB_USERNAME=root
+                DB_PASSWORD=password123
+                DB_NAME=sistema_meniu
+                DB_SYNCHRONIZE=true
+                JWT_SECRET=super_secret_jwt_key
+                NODE_ENV=development</code></pre>
+                    </li>
+
+                    <li>
+                        Instalar las dependencias del backend:
+                        <pre><code>cd Meniu_Backend
+                npm install</code></pre>
+                    </li>
+
+                    <li>
+                        Compilar y ejecutar el backend:
+                        <pre><code>npm run build
+                npm run start:dev</code></pre>
+                    </li>
+
+                    <li>
+                        Verificar que el backend esté funcionando desde:
+                        <pre><code>http://localhost:3000</code></pre>
+                    </li>
+
+                    <li>
+                        Acceder a la documentación de la API mediante Swagger:
+                        <pre><code>http://localhost:3000/api</code></pre>
+                    </li>
+
+                    <li>
+                        Instalar las dependencias del frontend:
+                        <pre><code>cd Meniu_Frontend
+                npm install</code></pre>
+                    </li>
+
+                    <li>
+                        Ejecutar el frontend en modo desarrollo:
+                        <pre><code>npm run dev</code></pre>
+                    </li>
+
+                    <li>
+                        Abrir el proyecto en el navegador desde la ruta generada por Vite, normalmente:
+                        <pre><code>http://localhost:5173</code></pre>
+                    </li>
+                </ol>
+
+                <h2>Comandos de instalación o ejecución</h2>
+                <pre><code># Backend
+                cd Meniu_Backend
+                npm install
+                npm run build
+                npm run start:dev
+
+                # Frontend
+                cd Meniu_Frontend
+                npm install
+                npm run dev
+
+                # Vista previa de producción del frontend
+                npm run build
+                npm run preview</code></pre>
+
+                <h2>Configuración importante</h2>
+                <p>
+                    Para que Meniu funcione correctamente, primero debe estar activa la base de datos en MySQL y luego debe ejecutarse el backend.
+                    Después de iniciar el backend, el frontend puede conectarse a la API para gestionar restaurantes, usuarios, productos, mesas y pedidos.
+                </p>
+
+                <p>
+                    Si se desea ejecutar todo de forma local, se debe revisar la configuración de conexión del frontend hacia la API, ya que algunas rutas pueden estar apuntando a un servidor desplegado.
+                    En ese caso, se debe cambiar la URL de la API por la ruta local del backend:
+                </p>
+
+                <pre><code>http://localhost:3000</code></pre>
+
+                <h2>Conclusión técnica</h2>
+                <p>
+                    Meniu demuestra una solución tecnológica orientada a restaurantes, integrando menú digital, administración de productos, gestión de mesas,
+                    autenticación de usuarios y manejo de pedidos en tiempo real. El proyecto combina frontend moderno, backend escalable y base de datos relacional,
+                    mostrando una propuesta funcional para mejorar la experiencia de clientes y la operación interna de un restaurante.
+                </p>
+
+            <div class="project-actions">
+                <a class="win98-button" href="../proyectos.html">Volver a proyectos</a>
+                <a class="win98-button" href="../index.html">Volver al inicio</a>
+            </div>
+        </article>
+
+        <div class="window-statusbar">
+            <span>Page 1</span>
+            <span>Sec 1</span>
+            <span>Doc</span>
+            <span>Ln 1</span>
+            <span>Col 1</span>
+        </div>
+    </section>
+
+    <nav class="navbar" aria-label="Navegación principal">
+        <a class="start-button" href="../index.html">
+            <span class="windows-logo">▣</span>
+            Start
+        </a>
+
+         <a class="taskbar-window" href="../index.html">Inicio</a>
+        <a class="taskbar-window" href="../perfil.html">Perfil</a>
+        <a class="taskbar-window" href="../educacion.html">Educacion</a>
+        <a class="taskbar-window" href="../tecnologias.html">Tecnologias</a>
+        <a class="taskbar-window active" href="../proyectos.html">Proyectos</a>
+
+        <div class="clock" id="clock"></div>
+    </nav>
+
+    <script src="../JS/window.js"></script>
+    <script src="../JS/clock.js"></script>
+</body>
+</html>

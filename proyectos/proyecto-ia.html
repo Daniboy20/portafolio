@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Proyecto de IA | Documentación</title>
+
+    <link rel="stylesheet" href="../CSS/body.css">
+    <link rel="stylesheet" href="../CSS/windows.css">
+    <link rel="stylesheet" href="../CSS/word.css">
+    <link rel="stylesheet" href="../CSS/projects-extra.css">
+</head>
+<body>
+
+    <main class="desktop" aria-label="Escritorio del proyecto">
+        <a class="desktop-icon" href="../index.html">
+            <img src="../SOURCES/icons/w2k-programs.ico" alt="">
+            <span>Inicio</span>
+        </a>
+
+        <a class="desktop-icon" href="../proyectos.html">
+            <img src="../SOURCES/icons/w98_accessibility_two_windows.ico" alt="">
+            <span>Proyectos</span>
+        </a>
+
+        <button class="desktop-icon" type="button" data-open-window="projectDocWindow">
+            <img src="../SOURCES/icons/w2k-programs.ico" alt="">
+            <span>Documento</span>
+        </button>
+    </main>
+
+    <section class="win98-window doc-window is-open" id="projectDocWindow" aria-label="Documentación de Proyecto de IA">
+        <div class="window-titlebar drag-handle">
+            <div class="window-title">
+                <img src="../SOURCES/icons/w2k-settings.ico" alt="">
+                <span>Microsoft Word - Proyecto de IA</span>
+            </div>
+
+            <div class="window-buttons">
+                <button type="button" aria-label="Minimizar">_</button>
+                <button type="button" aria-label="Maximizar">□</button>
+                <button type="button" aria-label="Cerrar" data-close-window>×</button>
+            </div>
+        </div>
+
+        <img class="window-strip" src="../SOURCES/menu/word-toolbar-1.png" alt="">
+        <img class="window-strip" src="../SOURCES/menu/word-toolbar-2.png" alt="">
+        <img class="window-strip" src="../SOURCES/menu/word-toolbar-3.png" alt="">
+
+        <article class="doc-page">
+            <h1>Proyecto de IA</h1>
+            <p><strong>Clasificación de animales mediante inteligencia artificial.</strong></p>
+
+            <h2>Descripción general</h2>
+            <p>
+                El Proyecto de IA está enfocado en clasificar animales por grupos usando aprendizaje profundo. El sistema trabaja con imágenes organizadas por categorías y un modelo entrenable para reconocer patrones visuales.
+            </p>
+
+            <h2>Lógica del sistema</h2>
+            <p>
+                La lógica general consiste en preparar un dataset, organizar imágenes en carpetas de entrenamiento y validación, entrenar un modelo de clasificación y luego usar una función de predicción para identificar a qué grupo pertenece una imagen nueva.
+            </p>
+
+            <h2>Tecnologías utilizadas</h2>
+                <ul>
+                    <li>Python como lenguaje principal del proyecto.</li>
+                    <li>TensorFlow y Keras para la creación, entrenamiento y evaluación del modelo de inteligencia artificial.</li>
+                    <li>MobileNetV2 como arquitectura base para aplicar transferencia de aprendizaje.</li>
+                    <li>NumPy y librerías auxiliares para el manejo de datos.</li>
+                    <li>PIL o herramientas equivalentes para el procesamiento de imágenes.</li>
+                    <li>Dataset organizado en carpetas por clase para el entrenamiento del modelo.</li>
+                    <li>Entorno virtual de Python para administrar las dependencias.</li>
+                    <li>Sistema operativo Linux como entorno principal de desarrollo.</li>
+                    <li>GPU NVIDIA opcional para acelerar el proceso de entrenamiento.</li>
+                </ul>
+
+                <h2>Requisitos previos</h2>
+                <ul>
+                    <li>Python instalado en el sistema.</li>
+                    <li>pip actualizado para instalar dependencias.</li>
+                    <li>Entorno virtual de Python recomendado.</li>
+                    <li>TensorFlow instalado correctamente.</li>
+                    <li>Dataset de imágenes organizado por categorías o clases.</li>
+                    <li>Espacio suficiente en disco para almacenar imágenes, modelos y resultados de entrenamiento.</li>
+                    <li>GPU NVIDIA compatible, opcional, para mejorar el rendimiento durante el entrenamiento.</li>
+                </ul>
+
+                <h2>Disponibilidad del proyecto</h2>
+                <p>
+                    Este proyecto fue desarrollado de forma local en un entorno Linux, por lo que actualmente no cuenta con un repositorio público en GitHub.
+                    Los archivos del sistema, scripts de entrenamiento, modelos generados y dataset fueron manejados directamente desde el equipo de desarrollo.
+                </p>
+
+                <h2>Guía de instalación paso a paso</h2>
+                <ol>
+                    <li>
+                        Crear una carpeta local para el proyecto:
+                        <pre><code>mkdir ProyectoIA
+                cd ProyectoIA</code></pre>
+                    </li>
+
+                    <li>
+                        Crear un entorno virtual de Python:
+                        <pre><code>python3 -m venv .venv</code></pre>
+                    </li>
+
+                    <li>
+                        Activar el entorno virtual en Linux:
+                        <pre><code>source .venv/bin/activate</code></pre>
+                    </li>
+
+                    <li>
+                        Actualizar pip:
+                        <pre><code>pip install --upgrade pip</code></pre>
+                    </li>
+
+                    <li>
+                        Instalar las librerías principales del proyecto:
+                        <pre><code>pip install tensorflow numpy pillow matplotlib</code></pre>
+                    </li>
+
+                    <li>
+                        Organizar el dataset en carpetas separadas por clase. Por ejemplo:
+                        <pre><code>data/
+                ├── train/
+                │   ├── mamiferos/
+                │   ├── aves/
+                │   ├── reptiles/
+                │   ├── anfibios/
+                │   ├── peces/
+                │   ├── insectos/
+                │   ├── aranas/
+                │   └── moluscos/
+                └── val/
+                    ├── mamiferos/
+                    ├── aves/
+                    ├── reptiles/
+                    ├── anfibios/
+                    ├── peces/
+                    ├── insectos/
+                    ├── aranas/
+                    └── moluscos/</code></pre>
+                    </li>
+
+                    <li>
+                        Verificar que las rutas del dataset coincidan con las rutas configuradas en los scripts del proyecto.
+                    </li>
+
+                    <li>
+                        Ejecutar el script de entrenamiento del modelo:
+                        <pre><code>python train.py</code></pre>
+                    </li>
+
+                    <li>
+                        Guardar el modelo entrenado para utilizarlo posteriormente en predicciones:
+                        <pre><code>modelo_animales.h5</code></pre>
+                    </li>
+
+                    <li>
+                        Ejecutar el script de predicción con una imagen de prueba:
+                        <pre><code>python predict_image.py</code></pre>
+                    </li>
+                </ol>
+
+                <h2>Comandos de instalación o ejecución</h2>
+                <pre><code># Crear carpeta del proyecto
+                mkdir ProyectoIA
+                cd ProyectoIA
+
+                # Crear entorno virtual
+                python3 -m venv .venv
+
+                # Activar entorno virtual en Linux
+                source .venv/bin/activate
+
+                # Actualizar pip
+                pip install --upgrade pip
+
+                # Instalar dependencias principales
+                pip install tensorflow numpy pillow matplotlib
+
+                # Ejecutar entrenamiento
+                python train.py
+
+                # Ejecutar predicción
+                python predict_image.py</code></pre>
+
+                <h2>Configuración importante</h2>
+                <p>
+                    Antes de ejecutar el entrenamiento, se debe revisar la ruta del dataset, los nombres de las clases,
+                    el tamaño de imagen esperado por el modelo y la ubicación donde se guardará el modelo entrenado.
+                    También es importante verificar que TensorFlow reconozca correctamente la GPU si se desea acelerar el entrenamiento.
+                </p>
+
+                <p>
+                    En este proyecto, el dataset fue organizado en categorías generales de animales, permitiendo que el modelo aprendiera a clasificar imágenes
+                    en grupos como mamíferos, aves, reptiles, anfibios, peces, insectos, arañas y moluscos.
+                </p>
+
+                <h2>Conclusión técnica</h2>
+                <p>
+                    Este proyecto demuestra conocimientos de inteligencia artificial aplicada, aprendizaje profundo, procesamiento de imágenes y organización de datasets.
+                    Además, refleja el uso de Python, TensorFlow y Keras para construir un modelo capaz de clasificar animales a partir de imágenes,
+                    aplicando conceptos como transferencia de aprendizaje, entrenamiento supervisado y evaluación de modelos.
+                </p>
+
+                <h2>Aviso</h2>
+                <p>
+                    Debido a que el proyecto fue desarrollado y probado en un entorno local de Linux, actualmente no se encuentra publicado en GitHub.
+                    Sin embargo, su implementación incluyó scripts de entrenamiento, organización de dataset, pruebas de predicción y generación de un modelo entrenado.
+                </p>
+
+            <div class="project-actions">
+                <a class="win98-button" href="../proyectos.html">Volver a proyectos</a>
+                <a class="win98-button" href="../index.html">Volver al inicio</a>
+            </div>
+        </article>
+
+        <div class="window-statusbar">
+            <span>Page 1</span>
+            <span>Sec 1</span>
+            <span>Doc</span>
+            <span>Ln 1</span>
+            <span>Col 1</span>
+        </div>
+    </section>
+
+    <nav class="navbar" aria-label="Navegación principal">
+        <a class="start-button" href="../index.html">
+            <span class="windows-logo">▣</span>
+            Start
+        </a>
+
+         <a class="taskbar-window" href="../index.html">Inicio</a>
+        <a class="taskbar-window" href="../perfil.html">Perfil</a>
+        <a class="taskbar-window" href="../educacion.html">Educacion</a>
+        <a class="taskbar-window" href="../tecnologias.html">Tecnologias</a>
+        <a class="taskbar-window active" href="../proyectos.html">Proyectos</a>
+        <div class="clock" id="clock"></div>
+    </nav>
+
+    <script src="../JS/window.js"></script>
+    <script src="../JS/clock.js"></script>
+</body>
+</html>

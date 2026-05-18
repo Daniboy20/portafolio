@@ -1,0 +1,159 @@
+/* Estilos extra para proyectos y documentación técnica */
+
+.project-grid {
+    margin-top: 18px;
+
+    display: grid;
+    grid-template-columns: repeat(2, minmax(240px, 1fr));
+    gap: 14px;
+}
+
+.project-card {
+    padding: 14px;
+
+    background-color: white;
+
+    border-top: 2px solid var(--win-light);
+    border-left: 2px solid var(--win-light);
+    border-right: 2px solid var(--win-dark);
+    border-bottom: 2px solid var(--win-dark);
+}
+
+.project-card h2 {
+    margin: 0 0 8px 0;
+    font-family: "MS Sans Serif", Arial, sans-serif;
+    font-size: 18px;
+}
+
+.project-card p {
+    margin: 0 0 12px 0;
+    font-size: 16px;
+    line-height: 1.35;
+}
+
+.project-meta {
+    margin: 10px 0;
+
+    display: flex;
+    gap: 6px;
+    flex-wrap: wrap;
+}
+
+.project-tag {
+    padding: 3px 7px;
+
+    background-color: var(--win-gray);
+
+    border-top: 1px solid var(--win-light);
+    border-left: 1px solid var(--win-light);
+    border-right: 1px solid var(--win-dark);
+    border-bottom: 1px solid var(--win-dark);
+
+    font-family: "MS Sans Serif", Arial, sans-serif;
+    font-size: 12px;
+}
+
+.doc-window {
+    position: absolute;
+    top: 55px;
+    left: 150px;
+
+    width: 900px;
+    max-width: calc(100vw - 40px);
+}
+
+.doc-page {
+    height: 500px;
+    margin: 0 14px;
+    padding: 34px 48px;
+
+    background-color: white;
+    color: black;
+
+    border-top: 2px solid var(--win-dark);
+    border-left: 2px solid var(--win-dark);
+    border-right: 2px solid var(--win-light);
+    border-bottom: 2px solid var(--win-light);
+
+    overflow-y: auto;
+
+    font-family: "Times New Roman", serif;
+}
+
+.doc-page h1 {
+    margin: 0 0 4px 0;
+    font-size: 32px;
+}
+
+.doc-page h2 {
+    margin: 26px 0 8px 0;
+    font-size: 22px;
+}
+
+.doc-page h3 {
+    margin: 18px 0 6px 0;
+    font-size: 19px;
+}
+
+.doc-page p,
+.doc-page li {
+    font-size: 18px;
+    line-height: 1.42;
+}
+
+.doc-page pre {
+    padding: 12px;
+    overflow-x: auto;
+
+    background-color: rgb(245, 245, 245);
+
+    border-top: 2px solid var(--win-dark);
+    border-left: 2px solid var(--win-dark);
+    border-right: 2px solid var(--win-light);
+    border-bottom: 2px solid var(--win-light);
+}
+
+.doc-page code {
+    font-family: Consolas, "Courier New", monospace;
+    font-size: 15px;
+}
+
+.project-actions {
+    margin-top: 18px;
+
+    display: flex;
+    gap: 10px;
+    flex-wrap: wrap;
+}
+
+@media (max-width: 768px) {
+    .project-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .doc-window {
+        position: static;
+        width: calc(100vw - 20px);
+        max-width: none;
+        margin: 10px;
+    }
+
+    .doc-page {
+        height: auto;
+        max-height: 62vh;
+        padding: 24px 22px;
+    }
+
+    .doc-page h1 {
+        font-size: 25px;
+    }
+
+    .doc-page h2 {
+        font-size: 20px;
+    }
+
+    .doc-page p,
+    .doc-page li {
+        font-size: 16px;
+    }
+}

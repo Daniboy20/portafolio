@@ -1,0 +1,143 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Profesional | Proyectos</title>
+
+    <link rel="stylesheet" href="CSS/body.css">
+    <link rel="stylesheet" href="CSS/windows.css">
+    <link rel="stylesheet" href="CSS/pages.css">
+    <link rel="stylesheet" href="CSS/projects-extra.css">
+</head>
+<body>
+
+    <main class="desktop" aria-label="Escritorio de proyectos">
+
+        <a class="desktop-icon" href="index.html">
+            <img src="SOURCES/icons/w2k-programs.ico" alt="">
+            <span>Home</span>
+        </a>
+
+        <a class="desktop-icon" href="proyectos/cine.html">
+            <img src="SOURCES/icons/w2k_movie_maker.ico" alt="">
+            <span>Cine</span>
+        </a>
+
+        <a class="desktop-icon" href="proyectos/meniu.html">
+            <img src="SOURCES/icons/w2k_wmp_4.ico" alt="">
+            <span>Meniu</span>
+        </a>
+
+        <a class="desktop-icon" href="proyectos/registro-unah.html">
+            <img src="SOURCES/icons/w98_registration.ico" alt="">
+            <span>Registro UNAH</span>
+        </a>
+
+        <a class="desktop-icon" href="proyectos/proyecto-ia.html">
+            <img src="SOURCES/icons/w98_camera.ico" alt="">
+            <span>Proyecto IA</span>
+        </a>
+
+    </main>
+
+    <section class="win98-window projects-window is-open" aria-label="Listado de proyectos">
+        <div class="window-titlebar drag-handle">
+            <div class="window-title">
+                <img src="SOURCES/icons/w2k-programs.ico" alt="">
+                <span>Projects Explorer</span>
+            </div>
+
+            <div class="window-buttons">
+                <button type="button" aria-label="Minimizar">_</button>
+                <button type="button" aria-label="Maximizar">□</button>
+                <button type="button" aria-label="Cerrar" data-close-window>×</button>
+            </div>
+        </div>
+
+        <div class="window-content">
+            <h1>Mis Proyectos</h1>
+
+            <p>
+                Cada proyecto tiene su propio archivo HTML independiente con documentación técnica,
+                lógica del sistema, requisitos y guía de instalación.
+            </p>
+
+            <div class="project-grid">
+
+                <article class="project-card">
+                    <h2>Sistema de Cine</h2>
+                    <p>
+                        Sistema orientado a la gestión de películas, funciones, salas, horarios y reservas.
+                    </p>
+                    <div class="project-meta">
+                        <span class="project-tag">Web</span>
+                        <span class="project-tag">CRUD</span>
+                        <span class="project-tag">Base de datos</span>
+                        
+                    </div>
+                    <a class="win98-button" href="proyectos/cine.html">Abrir documentación</a>
+                </article>
+
+                <article class="project-card">
+                    <h2>Meniu</h2>
+                    <p>
+                        Plataforma de menú digital por QR para restaurantes, pensada para mejorar la experiencia del cliente.
+                    </p>
+                    <div class="project-meta">
+                        <span class="project-tag">Frontend</span>
+                        <span class="project-tag">UX</span>
+                        <span class="project-tag">Restaurantes</span>
+                    </div>
+                    <a class="win98-button" href="proyectos/meniu.html">Abrir documentación</a>
+                </article>
+
+                <article class="project-card">
+                    <h2>Registro UNAH</h2>
+                    <p>
+                        Sistema inspirado en procesos académicos de registro, estudiantes, solicitudes y validaciones.
+                    </p>
+                    <div class="project-meta">
+                        <span class="project-tag">Académico</span>
+                        <span class="project-tag">Validaciones</span>
+                        <span class="project-tag">SQL</span>
+                    </div>
+                    <a class="win98-button" href="proyectos/registro-unah.html">Abrir documentación</a>
+                </article>
+
+                <article class="project-card">
+                    <h2>Proyecto de IA</h2>
+                    <p>
+                        Clasificación de animales mediante inteligencia artificial, usando dataset organizado y modelo entrenable.
+                    </p>
+                    <div class="project-meta">
+                        <span class="project-tag">IA</span>
+                        <span class="project-tag">Python</span>
+                        <span class="project-tag">TensorFlow</span>
+                    </div>
+                    <a class="win98-button" href="proyectos/proyecto-ia.html">Abrir documentación</a>
+                </article>
+
+            </div>
+        </div>
+    </section>
+
+    <nav class="navbar" aria-label="Navegación principal">
+        <a class="start-button" href="index.html">
+            <span class="windows-logo">▣</span>
+            Start
+        </a>
+
+        <a class="taskbar-window " href="index.html">Inicio</a>
+        <a class="taskbar-window " href="perfil.html">Perfil</a>
+        <a class="taskbar-window " href="educacion.html">Educación</a>
+        <a class="taskbar-window active" href="tecnologias.html">Tecnologías</a>
+        <a class="taskbar-window " href="proyectos.html">Proyectos</a>
+
+        <div class="clock" id="clock"></div>
+    </nav>
+
+    <script src="JS/window.js"></script>
+    <script src="JS/clock.js"></script>
+</body>
+</html>

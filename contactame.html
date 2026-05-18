@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Profesional | Contacto</title>
+
+    <link rel="stylesheet" href="CSS/body.css">
+    <link rel="stylesheet" href="CSS/windows.css">
+    <link rel="stylesheet" href="CSS/contact.css">
+</head>
+<body>
+
+    <main class="desktop" aria-label="Escritorio de contacto">
+
+
+        <a class="desktop-icon" href="perfil.html">
+            <img src="SOURCES/icons/w98_user_card.ico" alt="">
+            <span>Perfil</span>
+        </a>
+
+        <a class="desktop-icon" href="educacion.html">
+            <img src="SOURCES/icons/w98_certificate.ico" alt="">
+            <span>Educación</span>
+        </a>
+
+        <a class="desktop-icon" href="tecnologias.html">
+            <img src="SOURCES/icons/w2k-settings.ico" alt="">
+            <span>Tecnologías</span>
+        </a>
+
+        <a class="desktop-icon" href="proyectos.html">
+            <img src="SOURCES/icons/w2k-programs.ico" alt="">
+            <span>Proyectos</span>
+        </a>
+
+        <button class="desktop-icon" type="button" data-open-window="contactWindow">
+            <img src="SOURCES/icons/w2k_network_neighborhood.ico" alt="">
+            <span>Contact Me</span>
+        </button>
+
+    </main>
+
+    <section class="win98-window contact-window is-open" id="contactWindow" aria-label="Información de contacto">
+        <div class="window-titlebar drag-handle">
+            <div class="window-title">
+                <img src="SOURCES/icons/w2k_network_neighborhood.ico" alt="">
+                <span>Microsoft Word - Contact Me</span>
+            </div>
+
+            <div class="window-buttons">
+                <button type="button" aria-label="Minimizar">_</button>
+                <button type="button" aria-label="Maximizar">□</button>
+                <button type="button" aria-label="Cerrar" data-close-window>×</button>
+            </div>
+        </div>
+
+        <img class="window-strip" src="SOURCES/menu/word-toolbar-1.png" alt="">
+        <img class="window-strip" src="SOURCES/menu/word-toolbar-2.png" alt="">
+        <img class="window-strip" src="SOURCES/menu/word-toolbar-3.png" alt="">
+
+        <article class="contact-page">
+            <h1>Contacto</h1>
+            <h2>Daniel Mejía Palacios</h2>
+
+            <p class="contact-intro">
+                En esta sección se encuentran mis medios de contacto profesional.
+            </p>
+
+            <div class="contact-grid">
+                <div class="contact-card">
+                    <div class="contact-icon">TEL</div>
+                    <div class="contact-info">
+                        <strong>Número</strong>
+                        <span>+504 9740-9395</span>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">@</div>
+                    <div class="contact-info">
+                        <strong>Correo</strong>
+                        <a href="mailto:mejiadaniel898@gmail.com">mejiadaniel898@gmail.com</a>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">LOC</div>
+                    <div class="contact-info">
+                        <strong>Ubicación</strong>
+                        <span>Honduras</span>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">GH</div>
+                    <div class="contact-info">
+                        <strong>GitHub</strong>
+                        <a href="https://github.com/Daniboy20" target="_blank" rel="noopener noreferrer">
+                            github.com/Daniboy20
+                        </a>
+                    </div>
+                </div>
+
+                <div class="contact-card">
+                    <div class="contact-icon">IN</div>
+                    <div class="contact-info">
+                        <strong>LinkedIn</strong>
+                        <a href="https://www.linkedin.com/in/daniel-mejia-01a45b268/" target="_blank" rel="noopener noreferrer">
+                            Daniel Mejia
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </article>
+
+        <div class="window-statusbar">
+            <span>Page 1</span>
+            <span>Sec 1</span>
+            <span>1/1</span>
+            <span>Ln 1</span>
+            <span>Col 1</span>
+        </div>
+    </section>
+
+    <nav class="navbar" aria-label="Navegación principal">
+        <a class="start-button" href="index.html">
+            <span class="windows-logo">▣</span>
+            Start
+        </a>
+
+        <a class="taskbar-window" href="index.html">Inicio</a>
+        <a class="taskbar-window" href="perfil.html">Perfil</a>
+        <a class="taskbar-window" href="educacion.html">Educación</a>
+        <a class="taskbar-window" href="proyectos.html">Proyectos</a>
+        <a class="taskbar-window active" href="contactame.html">Contacto</a>
+
+        <div class="clock" id="clock"></div>
+    </nav>
+
+    <script src="JS/window.js"></script>
+    <script src="JS/clock.js"></script>
+</body>
+</html>

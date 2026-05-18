@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistema de Cine | Documentación</title>
+
+    <link rel="stylesheet" href="../CSS/body.css">
+    <link rel="stylesheet" href="../CSS/windows.css">
+    <link rel="stylesheet" href="../CSS/word.css">
+    <link rel="stylesheet" href="../CSS/projects-extra.css">
+</head>
+<body>
+
+    <main class="desktop" aria-label="Escritorio del proyecto">
+        <a class="desktop-icon" href="../index.html">
+            <img src="../SOURCES/icons/w2k-programs.ico" alt="">
+            <span>Inicio</span>
+        </a>
+
+        <a class="desktop-icon" href="../proyectos.html">
+            <img src="../SOURCES/icons/w98_accessibility_two_windows.ico" alt="">
+            <span>Proyectos</span>
+        </a>
+
+
+        <button class="desktop-icon" type="button" data-open-window="projectDocWindow">
+            <img src="../SOURCES/icons/w2k-programs.ico" alt="">
+            <span>Documento</span>
+        </button>
+    </main>
+
+    <section class="win98-window doc-window is-open" id="projectDocWindow" aria-label="Documentación de Sistema de Cine">
+        <div class="window-titlebar drag-handle">
+            <div class="window-title">
+                <img src="../SOURCES/icons/w2k-programs.ico" alt="">
+                <span>Microsoft Word - Sistema de Cine</span>
+            </div>
+
+            <div class="window-buttons">
+                <button type="button" aria-label="Minimizar">_</button>
+                <button type="button" aria-label="Maximizar">□</button>
+                <button type="button" aria-label="Cerrar" data-close-window>×</button>
+            </div>
+        </div>
+
+        <img class="window-strip" src="../SOURCES/menu/word-toolbar-1.png" alt="">
+        <img class="window-strip" src="../SOURCES/menu/word-toolbar-2.png" alt="">
+        <img class="window-strip" src="../SOURCES/menu/word-toolbar-3.png" alt="">
+
+        <article class="doc-page">
+            <h1>Sistema de Cine</h1>
+            <p><strong>Proyecto web para administración de películas, funciones y reservas.</strong></p>
+
+            <h2>Descripción general</h2>
+            <p>
+                El Sistema de Cine es un proyecto enfocado en organizar la información de un cine, permitiendo manejar películas, salas, horarios, funciones y posibles reservas o compras de boletos.
+            </p>
+
+            <h2>Lógica del sistema</h2>
+            <p>
+                La lógica principal consiste en registrar películas, asignarlas a funciones, relacionar cada función con una sala y permitir que el usuario consulte disponibilidad. En una versión administrativa, el sistema puede incluir operaciones CRUD para películas, salas, horarios y usuarios.
+            </p>
+
+            <h2>Tecnologías utilizadas</h2>
+            <ul>
+                    <li>Frontend desarrollado con Laravel, Blade, Bootstrap, CSS y JavaScript para la interfaz de usuario.</li>
+                    <li>Backend desarrollado con Java y Spring Boot para la gestión de películas, salas, funciones, clientes, boletos y reservas.</li>
+                    <li>Base de datos relacional para películas, salas, funciones y reservas.</li>
+                    <li>Validaciones para horarios, disponibilidad y datos de usuario.</li>
+            </ul>
+
+            <h2>Requisitos previos</h2>
+                    <ul>
+                        <li>Navegador web moderno.</li>
+                        <li>Visual Studio Code u otro editor de código.</li>
+                        <li>Git instalado para clonar los repositorios.</li>
+                        <li>PHP y Composer para ejecutar el frontend desarrollado con Laravel.</li>
+                        <li>Node.js y npm para compilar los recursos del frontend.</li>
+                        <li>Java 17 para ejecutar el backend desarrollado con Spring Boot.</li>
+                        <li>MySQL como gestor de base de datos.</li>
+                        <li>Repositorio Frontend:
+                            <a class="win98-button" href="https://github.com/Daniboy20/frontend_proyecto_lenguajes_cine" target="_blank">
+                                FrontEnd Cine
+                            </a>
+                        </li>
+                        <li>Repositorio BackEnd:
+                            <a class="win98-button" href="https://github.com/estvn/backend_proyecto_lenguajes_cine" target="_blank">
+                                BackEnd Cine
+                            </a>
+                        </li>
+                    </ul>
+
+                    <h2>Guía de instalación paso a paso</h2>
+                    <ol>
+                        <li>
+                            Clonar ambos repositorios del proyecto desde GitHub:
+                            <pre><code>git clone https://github.com/Daniboy20/frontend_proyecto_lenguajes_cine
+                    git clone https://github.com/estvn/backend_proyecto_lenguajes_cine</code></pre>
+                        </li>
+
+                        <li>
+                            Abrir las carpetas del frontend y backend en Visual Studio Code.
+                        </li>
+
+                        <li>
+                            Crear la base de datos en MySQL. El backend utiliza una base de datos llamada:
+                            <pre><code>cine</code></pre>
+                        </li>
+
+                        <li>
+                            Configurar la conexión del backend con MySQL en el archivo:
+                            <pre><code>src/main/resources/application.properties</code></pre>
+                            Por defecto, el proyecto utiliza el usuario <strong>root</strong>, contraseña vacía y el puerto <strong>3306</strong>.
+                        </li>
+
+                        <li>
+                            Ejecutar el backend con Maven:
+                            <pre><code>cd backend_proyecto_lenguajes_cine
+                    ./mvnw spring-boot:run</code></pre>
+                            En Windows también puede ejecutarse con:
+                            <pre><code>mvnw.cmd spring-boot:run</code></pre>
+                        </li>
+
+                        <li>
+                            Verificar que el backend esté funcionando en:
+                            <pre><code>http://localhost:8080</code></pre>
+                            La documentación de la API puede consultarse desde Swagger en:
+                            <pre><code>http://localhost:8080/doc/swagger-ui.html</code></pre>
+                        </li>
+
+                        <li>
+                            Instalar las dependencias del frontend:
+                            <pre><code>cd frontend_proyecto_lenguajes_cine
+                    composer install
+                    npm install</code></pre>
+                        </li>
+
+                        <li>
+                            Crear el archivo de configuración del frontend:
+                            <pre><code>cp .env.example .env
+                    php artisan key:generate</code></pre>
+                        </li>
+
+                        <li>
+                            Compilar los recursos del frontend:
+                            <pre><code>npm run dev</code></pre>
+                        </li>
+
+                        <li>
+                            Ejecutar el frontend en servidor local:
+                            <pre><code>php artisan serve</code></pre>
+                        </li>
+
+                        <li>
+                            Acceder al sistema desde el navegador:
+                            <pre><code>http://localhost:8000</code></pre>
+                        </li>
+                    </ol>
+
+                    <h2>Notas de configuración</h2>
+                    <p>
+                        Para que el sistema funcione correctamente, el backend debe estar ejecutándose antes de utilizar las funciones principales del frontend.
+                        Además, la base de datos debe estar creada en MySQL y las credenciales de conexión deben coincidir con las configuradas en el proyecto.
+                    </p>
+
+            <div class="project-actions">
+                <a class="win98-button" href="../proyectos.html">Volver a proyectos</a>
+                <a class="win98-button" href="../index.html">Volver al inicio</a>
+            </div>
+        </article>
+
+        <div class="window-statusbar">
+            <span>Page 1</span>
+            <span>Sec 1</span>
+            <span>Doc</span>
+            <span>Ln 1</span>
+            <span>Col 1</span>
+        </div>
+    </section>
+
+    <nav class="navbar" aria-label="Navegación principal">
+        <a class="start-button" href="../index.html">
+            <span class="windows-logo">▣</span>
+            Start
+        </a>
+
+        <a class="taskbar-window" href="../index.html">Inicio</a>
+        <a class="taskbar-window" href="../perfil.html">Perfil</a>
+        <a class="taskbar-window" href="../educacion.html">Educacion</a>
+        <a class="taskbar-window" href="../tecnologias.html">Tecnologias</a>
+        <a class="taskbar-window active" href="../proyectos.html">Proyectos</a>
+
+        <div class="clock" id="clock"></div>
+    </nav>
+
+    <script src="../JS/window.js"></script>
+    <script src="../JS/clock.js"></script>
+</body>
+</html>

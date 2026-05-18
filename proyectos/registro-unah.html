@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Registro UNAH | Documentación</title>
+
+    <link rel="stylesheet" href="../CSS/body.css">
+    <link rel="stylesheet" href="../CSS/windows.css">
+    <link rel="stylesheet" href="../CSS/word.css">
+    <link rel="stylesheet" href="../CSS/projects-extra.css">
+</head>
+<body>
+
+    <main class="desktop" aria-label="Escritorio del proyecto">
+        <a class="desktop-icon" href="../index.html">
+            <img src="../SOURCES/icons/w2k-programs.ico" alt="">
+            <span>Inicio</span>
+        </a>
+
+        <a class="desktop-icon" href="../proyectos.html">
+            <img src="../SOURCES/icons/w98_accessibility_two_windows.ico" alt="">
+            <span>Proyectos</span>
+        </a>
+
+        <button class="desktop-icon" type="button" data-open-window="projectDocWindow">
+            <img src="../SOURCES/icons/w2k-programs.ico" alt="">
+            <span>Documento</span>
+        </button>
+    </main>
+
+    <section class="win98-window doc-window is-open" id="projectDocWindow" aria-label="Documentación de Registro UNAH">
+        <div class="window-titlebar drag-handle">
+            <div class="window-title">
+                <img src="../SOURCES/icons/w98_certificate.ico" alt="">
+                <span>Microsoft Word - Registro UNAH</span>
+            </div>
+
+            <div class="window-buttons">
+                <button type="button" aria-label="Minimizar">_</button>
+                <button type="button" aria-label="Maximizar">□</button>
+                <button type="button" aria-label="Cerrar" data-close-window>×</button>
+            </div>
+        </div>
+
+        <img class="window-strip" src="../SOURCES/menu/word-toolbar-1.png" alt="">
+        <img class="window-strip" src="../SOURCES/menu/word-toolbar-2.png" alt="">
+        <img class="window-strip" src="../SOURCES/menu/word-toolbar-3.png" alt="">
+
+        <article class="doc-page">
+            <h1>Registro UNAH</h1>
+            <p><strong>Sistema académico inspirado en procesos de registro universitario.</strong></p>
+
+            <h2>Descripción general</h2>
+            <p>
+                Registro UNAH es un sistema orientado a representar procesos académicos como gestión de estudiantes, solicitudes, matrícula, validaciones y control administrativo.
+            </p>
+
+            <h2>Lógica del sistema</h2>
+            <p>
+                La lógica del sistema puede incluir registro de estudiantes, revisión de solicitudes, validación de datos, asignación de carreras, control de estados y comunicación entre módulos académicos. Su enfoque principal es representar reglas de negocio similares a un entorno universitario.
+            </p>
+
+            <h2>Tecnologías utilizadas</h2>
+                <ul>
+                    <li>HTML5 y CSS3 para la estructura y el diseño de la interfaz.</li>
+                    <li>JavaScript para la interacción dinámica del sistema.</li>
+                    <li>Bootstrap para componentes visuales y diseño responsive.</li>
+                    <li>PHP para la construcción de vistas y procesamiento del sistema.</li>
+                    <li>Backend desarrollado en PHP para la gestión de solicitudes, usuarios, matrícula y procesos académicos.</li>
+                    <li>MySQL como base de datos relacional.</li>
+                    <li>Consultas SQL, procedimientos almacenados y scripts de carga de datos.</li>
+                    <li>Módulos separados para estudiantes, administradores, revisores, admisiones, matrícula, biblioteca, clases y calificaciones.</li>
+                </ul>
+
+                <h2>Requisitos previos</h2>
+                <ul>
+                    <li>Navegador web moderno.</li>
+                    <li>Visual Studio Code u otro editor de código.</li>
+                    <li>Git instalado para clonar los repositorios.</li>
+                    <li>Servidor local como XAMPP, Laragon o PHP Server.</li>
+                    <li>PHP instalado o incluido dentro del servidor local.</li>
+                    <li>MySQL instalado y en ejecución.</li>
+                    <li>Base de datos importada correctamente.</li>
+                    <li>
+                        Repositorio Frontend:
+                        <a class="win98-button" href="https://github.com/RegistroIsUnah/Frontend_Registro" target="_blank">
+                            FrontEnd Registro UNAH
+                        </a>
+                    </li>
+                    <li>
+                        Repositorio BackEnd:
+                        <a class="win98-button" href="https://github.com/RegistroIsUnah/Backend_Registro" target="_blank">
+                            BackEnd Registro UNAH
+                        </a>
+                    </li>
+                </ul>
+
+                <h2>Guía de instalación paso a paso</h2>
+                <ol>
+                    <li>
+                        Clonar los repositorios del frontend y backend:
+                        <pre><code>git clone https://github.com/RegistroIsUnah/Frontend_Registro
+                git clone https://github.com/RegistroIsUnah/Backend_Registro</code></pre>
+                    </li>
+
+                    <li>
+                        Abrir ambas carpetas en Visual Studio Code o en el editor de preferencia.
+                    </li>
+
+                    <li>
+                        Crear la base de datos en MySQL. El script del proyecto utiliza el nombre:
+                        <pre><code>sistemaregistro1</code></pre>
+                    </li>
+
+                    <li>
+                        Importar el script principal de la base de datos, ubicado en el backend:
+                        <pre><code>src/database/Base de Datos 2.0.txt</code></pre>
+                    </li>
+
+                    <li>
+                        Importar los datos iniciales del sistema usando el archivo:
+                        <pre><code>src/database/DML Base 2.0.txt</code></pre>
+                    </li>
+
+                    <li>
+                        Importar los procedimientos almacenados si el sistema los requiere:
+                        <pre><code>src/database/SP base de datos 2.0.txt</code></pre>
+                    </li>
+
+                    <li>
+                        Revisar la configuración de conexión a la base de datos en el backend:
+                        <pre><code>src/modules/config/DataBase.php</code></pre>
+                        En este archivo se deben ajustar el host, usuario, contraseña y nombre de la base de datos.
+                    </li>
+
+                    <li>
+                        Ejecutar el backend desde un servidor local. Por ejemplo, usando PHP Server:
+                        <pre><code>cd Backend_Registro
+                php -S localhost:8001 -t src/public</code></pre>
+                    </li>
+
+                    <li>
+                        Ejecutar el frontend en otro servidor local:
+                        <pre><code>cd Frontend_Registro
+                php -S localhost:8000</code></pre>
+                    </li>
+
+                    <li>
+                        Abrir el sistema desde el navegador:
+                        <pre><code>http://localhost:8000</code></pre>
+                    </li>
+                </ol>
+
+                <h2>Comandos de instalación o ejecución</h2>
+                <pre><code># Clonar repositorios
+                git clone https://github.com/RegistroIsUnah/Frontend_Registro
+                git clone https://github.com/RegistroIsUnah/Backend_Registro
+
+                # Ejecutar backend
+                cd Backend_Registro
+                php -S localhost:8001 -t src/public
+
+                # Ejecutar frontend
+                cd Frontend_Registro
+                php -S localhost:8000</code></pre>
+
+                <h2>Ejemplo usando XAMPP o Laragon</h2>
+                <pre><code># 1. Copiar ambas carpetas dentro de htdocs o www
+
+                Frontend_Registro
+                Backend_Registro
+
+                # 2. Iniciar Apache y MySQL
+
+                # 3. Abrir el frontend desde el navegador
+                http://localhost/Frontend_Registro
+
+                # 4. Verificar que el backend esté accesible
+                http://localhost/Backend_Registro/src/public</code></pre>
+
+                <h2>Configuración importante</h2>
+                <p>
+                    Es importante revisar el archivo de conexión del backend antes de ejecutar el sistema.
+                    En este archivo se configuran los datos necesarios para conectarse a MySQL, como el servidor,
+                    usuario, contraseña y nombre de la base de datos.
+                </p>
+
+                <pre><code>src/modules/config/DataBase.php</code></pre>
+
+                <p>
+                    También se debe verificar que el frontend esté apuntando correctamente a la ruta del backend.
+                    Si el backend se ejecuta de forma local, las solicitudes deben dirigirse a la ruta configurada
+                    en el servidor local.
+                </p>
+
+                <pre><code>http://localhost:8001</code></pre>
+
+                <h2>Conclusión técnica</h2>
+                <p>
+                    Registro UNAH demuestra el desarrollo de un sistema académico completo, integrando módulos de admisiones,
+                    estudiantes, matrícula, revisores, clases, biblioteca, calificaciones y solicitudes administrativas.
+                    El proyecto refleja el uso de frontend, backend, base de datos relacional y reglas académicas para simular
+                    procesos reales de una plataforma universitaria.
+                </p>
+
+            <div class="project-actions">
+                <a class="win98-button" href="../proyectos.html">Volver a proyectos</a>
+                <a class="win98-button" href="../index.html">Volver al inicio</a>
+            </div>
+        </article>
+
+        <div class="window-statusbar">
+            <span>Page 1</span>
+            <span>Sec 1</span>
+            <span>Doc</span>
+            <span>Ln 1</span>
+            <span>Col 1</span>
+        </div>
+    </section>
+
+    <nav class="navbar" aria-label="Navegación principal">
+        <a class="start-button" href="../index.html">
+            <span class="windows-logo">▣</span>
+            Start
+        </a>
+
+        <a class="taskbar-window" href="../index.html">Inicio</a>
+        <a class="taskbar-window" href="../perfil.html">Perfil</a>
+        <a class="taskbar-window" href="../educacion.html">Educacion</a>
+        <a class="taskbar-window" href="../tecnologias.html">Tecnologias</a>
+        <a class="taskbar-window active" href="../proyectos.html">Proyectos</a>
+
+        <div class="clock" id="clock"></div>
+    </nav>
+
+    <script src="../JS/window.js"></script>
+    <script src="../JS/clock.js"></script>
+</body>
+</html>

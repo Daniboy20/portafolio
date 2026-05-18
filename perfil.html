@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portafolio Profesional | Perfil</title>
+
+    <link rel="stylesheet" href="CSS/body.css">
+    <link rel="stylesheet" href="CSS/windows.css">
+    <link rel="stylesheet" href="CSS/word.css">
+    <link rel="stylesheet" href="CSS/profile.css">
+</head>
+<body>
+
+    <main class="desktop" aria-label="Escritorio de perfil">
+
+        <a class="desktop-icon" href="index.html">
+            <img src="SOURCES/icons/w2k-programs.ico" alt="">
+            <span>Inicio</span>
+        </a>
+
+        <button class="desktop-icon" type="button" data-open-window="aboutMeWindow">
+            <img src="SOURCES/icons/w98_user_card.ico" alt="">
+            <span>About Me</span>
+        </button>
+
+        <button class="desktop-icon" type="button" data-open-window="profilePhotoWindow">
+            <img src="SOURCES/icons/w98_user_card.ico" alt="">
+            <span>Photo</span>
+        </button>
+
+    </main>
+
+    <section class="win98-window word-window is-open" id="aboutMeWindow" aria-label="Perfil profesional">
+        <div class="window-titlebar drag-handle">
+            <div class="window-title">
+                <img src="SOURCES/icons/w98_user_card.ico" alt="">
+                <span>Microsoft Word - Perfil Profesional</span>
+            </div>
+
+            <div class="window-buttons">
+                <button type="button" aria-label="Minimizar">_</button>
+                <button type="button" aria-label="Maximizar">□</button>
+                <button type="button" aria-label="Cerrar" data-close-window>×</button>
+            </div>
+        </div>
+
+        <img class="window-strip" src="SOURCES/menu/word-toolbar-1.png" alt="">
+        <img class="window-strip" src="SOURCES/menu/word-toolbar-2.png" alt="">
+        <img class="window-strip" src="SOURCES/menu/word-toolbar-3.png" alt="">
+
+        <article class="word-page">
+            <h1>Daniel Mejía Palacios</h1>
+            <h2>Ingeniería en Sistemas</h2>
+
+            <p>
+                Soy estudiante de Ingeniería en Sistemas con interés en desarrollo web,
+                bases de datos, redes, inteligencia artificial y sistemas operativos.
+                Me gusta construir proyectos que mezclen diseño visual, lógica técnica
+                y una experiencia de usuario clara.
+            </p>
+
+            <section id="technologies">
+                <h2>Tecnologías que domino</h2>
+
+                <p>
+                    En este portafolio separo mis tecnologías por áreas para mostrar mejor
+                    mi perfil técnico: Frontend, Backend, Bases de Datos y Herramientas de QA,
+                    documentación y trabajo colaborativo.
+                </p>
+
+                <p>
+                    <a href="tecnologias.html">Abrir apartado completo de tecnologías</a>
+                </p>
+            </section>
+
+            <section id="education">
+                <h2>Formación académica</h2>
+                <p>
+                    Actualmente curso la carrera de Ingeniería en Sistemas, con formación
+                    en programación, redes, bases de datos, desarrollo web y fundamentos
+                    de sistemas operativos.
+                </p>
+            </section>
+
+            <section id="contact">
+                <h2>Contacto</h2>
+                <p>
+                    Correo: <a href="mailto:mejiadaniel898@gmail.com">mejiadaniel898@gmail.com</a>
+                </p>
+            </section>
+        </article>
+
+        <div class="word-statusbar">
+            <span>Page 1</span>
+            <span>Sec 1</span>
+            <span>1/1</span>
+            <span>Ln 1</span>
+            <span>Col 1</span>
+        </div>
+    </section>
+
+    <section class="win98-window profile-window is-open" id="profilePhotoWindow" aria-label="Foto de perfil">
+        <div class="window-titlebar drag-handle">
+            <div class="window-title">
+                <img src="SOURCES/icons/w98_user_card.ico" alt="">
+                <span>Daniel Mejía Palacios - Foto</span>
+            </div>
+
+            <div class="window-buttons">
+                <button type="button" aria-label="Minimizar">_</button>
+                <button type="button" aria-label="Maximizar">□</button>
+                <button type="button" aria-label="Cerrar" data-close-window>×</button>
+            </div>
+        </div>
+
+        <img class="window-strip" src="SOURCES/menu/w98-menu-bar.png" alt="">
+        <img class="window-strip" src="SOURCES/menu/w98-toolbar-1.png" alt="">
+        <img class="window-strip" src="SOURCES/menu/w98-toolbar-2.png" alt="">
+
+        <div class="profile-content">
+            <div class="profile-photo-frame">
+                <img src="SOURCES/profile.jpeg" alt="Foto de perfil de Daniel Mejía Palacios">
+            </div>
+        </div>
+    </section>
+
+    <nav class="navbar" aria-label="Navegación principal">
+        <a class="start-button" href="index.html">
+            <span class="windows-logo">▣</span>
+            Start
+        </a>
+
+        <a class="taskbar-window " href="index.html">Inicio</a>
+        <a class="taskbar-window active" href="perfil.html">Perfil</a>
+        <a class="taskbar-window " href="educacion.html">Educación</a>
+        <a class="taskbar-window " href="tecnologias.html">Tecnologías</a>
+        <a class="taskbar-window " href="proyectos.html">Proyectos</a>
+
+        <div class="clock" id="clock"></div>
+    </nav>
+
+    <script src="JS/window.js"></script>
+    <script src="JS/clock.js"></script>
+</body>
+</html>
